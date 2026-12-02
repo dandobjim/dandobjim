@@ -1,12 +1,11 @@
 # Daniel Doblas Jiménez
 
-Python backend & data engineer in Málaga, Spain. At [Ilkari](https://ilkari.tech/) I build
-the services and data platform behind a domain registration system (EPP).
+Python backend in Málaga, Spain. At [Ilkari](https://ilkari.tech/) I build
+the services behind a domain registration system (EPP).
 
 ## What I work on
 
-- **Backend**: Laravel, FastAPI
-- **Data**: dbt, Dagster, Airbyte, Polars
+- **Backend**: FastAPI
 - **Platform**: Docker, Kubernetes, GitHub Actions
 
 ## Featured projects
