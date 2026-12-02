@@ -1,6 +1,6 @@
 # Daniel Doblas Jiménez
 
-Python backend in Málaga, Spain. At [Ilkari](https://ilkari.tech/) I build
+Python Backend Engineer in Málaga, Spain. At [Ilkari](https://ilkari.tech/) I build
 the services behind a domain registration system (EPP).
 
 ## What I work on
