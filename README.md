@@ -5,7 +5,7 @@ the services behind a domain registration system (EPP).
 
 ## What I work on
 
-- **Backend**: FastAPI
+- **Backend**: FastAPI, Django
 - **Platform**: Docker, Kubernetes, GitHub Actions
 
 ## Featured projects
